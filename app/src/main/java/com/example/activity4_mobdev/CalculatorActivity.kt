@@ -17,4 +17,10 @@ class CalculatorActivity : AppCompatActivity() {
             insets
         }
     }
+
+    var currentInput: String = ""
+    var firstOperant: Double = 0.0
+    var currentOperator: String = ""
+
+
 }
