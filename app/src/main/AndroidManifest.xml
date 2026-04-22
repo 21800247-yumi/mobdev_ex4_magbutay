@@ -12,7 +12,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Activity4_mobdev">
         <activity
-            android:name=".MainActivity"
+            android:name=".CalculatorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
