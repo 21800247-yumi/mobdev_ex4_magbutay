@@ -22,5 +22,7 @@ class CalculatorActivity : AppCompatActivity() {
     var firstOperant: Double = 0.0
     var currentOperator: String = ""
 
-
+    fun addNumbers(a: Double, b: Double): Double {
+        return a + b
+    }
 }
